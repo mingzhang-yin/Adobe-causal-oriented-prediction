@@ -1,0 +1,27 @@
+# Only source, tests, and explicitly selected documentation may be published.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/CITATION.cff
+!/code/
+!/tests/
+!/.github/
+
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.json
+*.png
+*.pdf
+*.tex
+*.gz

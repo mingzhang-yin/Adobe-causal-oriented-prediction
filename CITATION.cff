@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the CoCo paper when using this code."
+title: "Adobe: Causal-Oriented Prediction"
+type: software
+authors:
+  - family-names: Yin
+    given-names: Mingzhang
+repository-code: "https://github.com/mingzhang-yin/Adobe-causal-oriented-prediction"
+abstract: "Code for cross-country predictive stability using CoCo-CMA-ES and regression baselines. No Adobe data or empirical outputs are distributed."
